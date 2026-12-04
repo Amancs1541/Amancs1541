@@ -3,13 +3,13 @@
  "stats": {
   "Repositories": "31",
   "Contributions": "145",
-  "Lines of Code": "5,896,940"
+  "Lines of Code": "5,892,936"
  },
  "stats_right": {
   "Stars": "2",
   "Followers": "1"
  },
- "loc_raw": 5896940,
+ "loc_raw": 5892936,
  "calendar": [
   [
    [
@@ -1590,6 +1590,10 @@
    ],
    [
     "2026-12-03",
+    0
+   ],
+   [
+    "2026-12-04",
     0
    ]
   ]
