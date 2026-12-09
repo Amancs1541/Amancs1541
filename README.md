@@ -12,6 +12,7 @@
 
 | Project | What it does |
 |---|---|
+| [**AccessPilot**](https://github.com/Amancs1541/AccessPiliot) | Identity governance and administration (IGA) platform that sits on top of Entra ID, Okta and Active Directory. Handles joiner-mover-leaver lifecycles, access packages, access reviews and separation-of-duties checks with approval workflows. Built with FastAPI, PostgreSQL and React/TypeScript. |
 | [**PhishIntel Analyzer**](https://github.com/Amancs1541/PhishIntel-Analyzer-) | Phishing email analysis combining zero-shot NLP, header checks and threat intelligence into an explainable risk score. [Read the write-up](https://medium.com/@amanvarma.clover/phishintel-analyzer-project-for-detecting-phishing-emails-8cef009f7450) |
 | [**LogSentinel**](https://github.com/Amancs1541/LogSentinal) | Web platform that lets small businesses upload logs, detect suspicious activity and review it on a dashboard. |
 | [**ML Anomaly Detection for IAM**](https://github.com/Amancs1541/ML-Anomaly-Det-IAM) | Machine-learning approach to spotting anomalies in identity and access logs. |
